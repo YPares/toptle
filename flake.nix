@@ -50,9 +50,9 @@
         packages.toptle = toptle;
 
         apps.default = {
+          inherit (toptle) meta;
           type = "app";
           program = "${toptle}/bin/toptle";
-          meta.description = "Toptle - Process monitor with terminal title integration";
         };
       }
     );
