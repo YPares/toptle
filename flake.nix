@@ -49,9 +49,10 @@
         packages.default = toptle;
         packages.toptle = toptle;
 
-        apps.default = flake-utils.lib.mkApp {
-          drv = toptle;
-          exePath = "/bin/toptle";
+        apps.default = {
+          type = "app";
+          program = "${toptle}/bin/toptle";
+          meta.description = "Toptle - Process monitor with terminal title integration";
         };
       }
     );
